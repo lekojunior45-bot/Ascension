@@ -1,0 +1,21 @@
+# Secrets — NE JAMAIS COMMITTER
+.streamlit/secrets.toml
+
+# Données apprenants — privées
+data/apprenants.json
+data/sessions.json
+data/projets.json
+data/quiz_results.json
+data/briefings/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
