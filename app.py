@@ -648,6 +648,12 @@ def inject_canvas_animation():
         50% { opacity: 0.5; }
         100% { transform: translateY(-100vh); opacity: 0; }
     }
+        /* ── Masquer les éléments Streamlit Cloud (Manage app, GitHub, crayon, menu) ── */
+    .stAppDeployButton { display: none !important; }
+    .stAppViewContainer span:has(svg[data-testid="stIconGithub"]) { display: none !important; }
+    #GithubIcon { visibility: hidden !important; }
+    a[href*="edit"] { display: none !important; }
+    #MainMenu { visibility: hidden !important; }
     footer { visibility: hidden !important; }
     </style>
     """, unsafe_allow_html=True)
